@@ -1,0 +1,483 @@
+{
+  "totalTimeTaken": "00:06:03.3439041",
+  "totalTimeTakenFormatted": "6m 3s",
+  "totalTokensUsed": 19447,
+  "promptTokens": 2884,
+  "completionTokens": 16563,
+  "totalCost": 0.52573000,
+  "totalCostFormatted": "$0.5257",
+  "apiCalls": [
+    {
+      "model": "openai/gpt-4-turbo",
+      "promptTokens": 241,
+      "completionTokens": 1240,
+      "totalTokens": 1481,
+      "cost": 0.03961000,
+      "purpose": "Structure Generation",
+      "timestamp": "2025-08-09T06:22:23.7461246Z",
+      "section": "Structure",
+      "moduleNumber": null,
+      "lessonNumber": null
+    },
+    {
+      "model": "openai/gpt-4-turbo",
+      "promptTokens": 167,
+      "completionTokens": 951,
+      "totalTokens": 1118,
+      "cost": 0.03020000,
+      "purpose": "Module 1, Lesson 1: What is React?",
+      "timestamp": "2025-08-09T06:22:42.8806261Z",
+      "section": "Lesson",
+      "moduleNumber": 1,
+      "lessonNumber": 1
+    },
+    {
+      "model": "openai/gpt-4-turbo",
+      "promptTokens": 170,
+      "completionTokens": 890,
+      "totalTokens": 1060,
+      "cost": 0.0284000,
+      "purpose": "Module 1, Lesson 2: Setting up a React Environment",
+      "timestamp": "2025-08-09T06:23:02.6855413Z",
+      "section": "Lesson",
+      "moduleNumber": 1,
+      "lessonNumber": 2
+    },
+    {
+      "model": "openai/gpt-4-turbo",
+      "promptTokens": 164,
+      "completionTokens": 1124,
+      "totalTokens": 1288,
+      "cost": 0.03536000,
+      "purpose": "Module 1, Lesson 3: Understanding JSX and Components",
+      "timestamp": "2025-08-09T06:23:26.7729382Z",
+      "section": "Lesson",
+      "moduleNumber": 1,
+      "lessonNumber": 3
+    },
+    {
+      "model": "openai/gpt-4-turbo",
+      "promptTokens": 170,
+      "completionTokens": 841,
+      "totalTokens": 1011,
+      "cost": 0.02693000,
+      "purpose": "Module 1, Lesson 4: State and Props in React",
+      "timestamp": "2025-08-09T06:23:44.8318055Z",
+      "section": "Lesson",
+      "moduleNumber": 1,
+      "lessonNumber": 4
+    },
+    {
+      "model": "openai/gpt-4-turbo",
+      "promptTokens": 162,
+      "completionTokens": 969,
+      "totalTokens": 1131,
+      "cost": 0.03069000,
+      "purpose": "Module 2, Lesson 1: Why Hooks?",
+      "timestamp": "2025-08-09T06:24:03.9348828Z",
+      "section": "Lesson",
+      "moduleNumber": 2,
+      "lessonNumber": 1
+    },
+    {
+      "model": "openai/gpt-4-turbo",
+      "promptTokens": 162,
+      "completionTokens": 1014,
+      "totalTokens": 1176,
+      "cost": 0.03204000,
+      "purpose": "Module 2, Lesson 2: Rules of Hooks",
+      "timestamp": "2025-08-09T06:24:23.5293648Z",
+      "section": "Lesson",
+      "moduleNumber": 2,
+      "lessonNumber": 2
+    },
+    {
+      "model": "openai/gpt-4-turbo",
+      "promptTokens": 167,
+      "completionTokens": 834,
+      "totalTokens": 1001,
+      "cost": 0.02669000,
+      "purpose": "Module 2, Lesson 3: Basic Hooks: useState",
+      "timestamp": "2025-08-09T06:24:40.7795253Z",
+      "section": "Lesson",
+      "moduleNumber": 2,
+      "lessonNumber": 3
+    },
+    {
+      "model": "openai/gpt-4-turbo",
+      "promptTokens": 166,
+      "completionTokens": 940,
+      "totalTokens": 1106,
+      "cost": 0.02986000,
+      "purpose": "Module 2, Lesson 4: Basic Hooks: useEffect",
+      "timestamp": "2025-08-09T06:25:02.0068011Z",
+      "section": "Lesson",
+      "moduleNumber": 2,
+      "lessonNumber": 4
+    },
+    {
+      "model": "openai/gpt-4-turbo",
+      "promptTokens": 163,
+      "completionTokens": 1032,
+      "totalTokens": 1195,
+      "cost": 0.03259000,
+      "purpose": "Module 3, Lesson 1: useContext Hook",
+      "timestamp": "2025-08-09T06:25:24.7808674Z",
+      "section": "Lesson",
+      "moduleNumber": 3,
+      "lessonNumber": 1
+    },
+    {
+      "model": "openai/gpt-4-turbo",
+      "promptTokens": 164,
+      "completionTokens": 986,
+      "totalTokens": 1150,
+      "cost": 0.03122000,
+      "purpose": "Module 3, Lesson 2: useReducer Hook",
+      "timestamp": "2025-08-09T06:25:47.4754336Z",
+      "section": "Lesson",
+      "moduleNumber": 3,
+      "lessonNumber": 2
+    },
+    {
+      "model": "openai/gpt-4-turbo",
+      "promptTokens": 160,
+      "completionTokens": 1009,
+      "totalTokens": 1169,
+      "cost": 0.03187000,
+      "purpose": "Module 3, Lesson 3: Custom Hooks",
+      "timestamp": "2025-08-09T06:26:10.1988528Z",
+      "section": "Lesson",
+      "moduleNumber": 3,
+      "lessonNumber": 3
+    },
+    {
+      "model": "openai/gpt-4-turbo",
+      "promptTokens": 159,
+      "completionTokens": 941,
+      "totalTokens": 1100,
+      "cost": 0.02982000,
+      "purpose": "Module 3, Lesson 4: Performance Optimization with Hooks",
+      "timestamp": "2025-08-09T06:26:34.4928695Z",
+      "section": "Lesson",
+      "moduleNumber": 3,
+      "lessonNumber": 4
+    },
+    {
+      "model": "openai/gpt-4-turbo",
+      "promptTokens": 169,
+      "completionTokens": 955,
+      "totalTokens": 1124,
+      "cost": 0.03034000,
+      "purpose": "Module 4, Lesson 1: Planning Your Project",
+      "timestamp": "2025-08-09T06:26:55.0494643Z",
+      "section": "Lesson",
+      "moduleNumber": 4,
+      "lessonNumber": 1
+    },
+    {
+      "model": "openai/gpt-4-turbo",
+      "promptTokens": 170,
+      "completionTokens": 1019,
+      "totalTokens": 1189,
+      "cost": 0.03227000,
+      "purpose": "Module 4, Lesson 2: Implementing Features Using Hooks",
+      "timestamp": "2025-08-09T06:27:20.6080244Z",
+      "section": "Lesson",
+      "moduleNumber": 4,
+      "lessonNumber": 2
+    },
+    {
+      "model": "openai/gpt-4-turbo",
+      "promptTokens": 166,
+      "completionTokens": 879,
+      "totalTokens": 1045,
+      "cost": 0.02803000,
+      "purpose": "Module 4, Lesson 3: Adding Navigation and Routing",
+      "timestamp": "2025-08-09T06:27:42.148406Z",
+      "section": "Lesson",
+      "moduleNumber": 4,
+      "lessonNumber": 3
+    },
+    {
+      "model": "openai/gpt-4-turbo",
+      "promptTokens": 164,
+      "completionTokens": 939,
+      "totalTokens": 1103,
+      "cost": 0.02981000,
+      "purpose": "Module 4, Lesson 4: Finalizing and Testing the Project",
+      "timestamp": "2025-08-09T06:28:01.5411482Z",
+      "section": "Lesson",
+      "moduleNumber": 4,
+      "lessonNumber": 4
+    }
+  ],
+  "generatedAt": "2025-08-09T06:21:59.1991073Z",
+  "topic": "React hooks",
+  "skillLevel": "beginner",
+  "language": "English",
+  "modulesGenerated": 4,
+  "lessonsGenerated": 16,
+  "primaryModel": "openai/gpt-4-turbo",
+  "modelUsageSummary": {
+    "openai/gpt-4-turbo": {
+      "model": "openai/gpt-4-turbo",
+      "callCount": 17,
+      "totalTokens": 19447,
+      "promptTokens": 2884,
+      "completionTokens": 16563,
+      "totalCost": 0.52573000,
+      "totalCostFormatted": "$0.5257",
+      "averageTokensPerCall": 1143
+    }
+  },
+  "sectionBreakdown": {
+    "structureGeneration": {
+      "model": "openai/gpt-4-turbo",
+      "tokens": 1481,
+      "promptTokens": 241,
+      "completionTokens": 1240,
+      "cost": 0.03961000,
+      "costFormatted": "$0.0396",
+      "duration": "00:00:24.5478317"
+    },
+    "modules": [
+      {
+        "moduleTitle": "Introduction to React and Basic Concepts",
+        "moduleNumber": 1,
+        "lessons": [
+          {
+            "lessonTitle": "What is React?",
+            "lessonNumber": 1,
+            "model": "openai/gpt-4-turbo",
+            "tokens": 1118,
+            "promptTokens": 167,
+            "completionTokens": 951,
+            "cost": 0.03020000,
+            "costFormatted": "$0.0302",
+            "duration": "00:00:19.1300326"
+          },
+          {
+            "lessonTitle": "Setting up a React Environment",
+            "lessonNumber": 2,
+            "model": "openai/gpt-4-turbo",
+            "tokens": 1060,
+            "promptTokens": 170,
+            "completionTokens": 890,
+            "cost": 0.0284000,
+            "costFormatted": "$0.0284",
+            "duration": "00:00:18.8028046"
+          },
+          {
+            "lessonTitle": "Understanding JSX and Components",
+            "lessonNumber": 3,
+            "model": "openai/gpt-4-turbo",
+            "tokens": 1288,
+            "promptTokens": 164,
+            "completionTokens": 1124,
+            "cost": 0.03536000,
+            "costFormatted": "$0.0354",
+            "duration": "00:00:23.0871041"
+          },
+          {
+            "lessonTitle": "State and Props in React",
+            "lessonNumber": 4,
+            "model": "openai/gpt-4-turbo",
+            "tokens": 1011,
+            "promptTokens": 170,
+            "completionTokens": 841,
+            "cost": 0.02693000,
+            "costFormatted": "$0.0269",
+            "duration": "00:00:17.0584163"
+          }
+        ],
+        "totalLessonTokens": 4477,
+        "totalLessonCost": 0.12089000,
+        "model": "openai/gpt-4-turbo",
+        "tokens": 4477,
+        "promptTokens": 0,
+        "completionTokens": 0,
+        "cost": 0.12089000,
+        "costFormatted": "$0.1209",
+        "duration": "00:01:22.0814295"
+      },
+      {
+        "moduleTitle": "Introduction to Hooks",
+        "moduleNumber": 2,
+        "lessons": [
+          {
+            "lessonTitle": "Why Hooks?",
+            "lessonNumber": 1,
+            "model": "openai/gpt-4-turbo",
+            "tokens": 1131,
+            "promptTokens": 162,
+            "completionTokens": 969,
+            "cost": 0.03069000,
+            "costFormatted": "$0.0307",
+            "duration": "00:00:18.1007991"
+          },
+          {
+            "lessonTitle": "Rules of Hooks",
+            "lessonNumber": 2,
+            "model": "openai/gpt-4-turbo",
+            "tokens": 1176,
+            "promptTokens": 162,
+            "completionTokens": 1014,
+            "cost": 0.03204000,
+            "costFormatted": "$0.0320",
+            "duration": "00:00:18.5941873"
+          },
+          {
+            "lessonTitle": "Basic Hooks: useState",
+            "lessonNumber": 3,
+            "model": "openai/gpt-4-turbo",
+            "tokens": 1001,
+            "promptTokens": 167,
+            "completionTokens": 834,
+            "cost": 0.02669000,
+            "costFormatted": "$0.0267",
+            "duration": "00:00:16.2499348"
+          },
+          {
+            "lessonTitle": "Basic Hooks: useEffect",
+            "lessonNumber": 4,
+            "model": "openai/gpt-4-turbo",
+            "tokens": 1106,
+            "promptTokens": 166,
+            "completionTokens": 940,
+            "cost": 0.02986000,
+            "costFormatted": "$0.0299",
+            "duration": "00:00:20.2269986"
+          }
+        ],
+        "totalLessonTokens": 4414,
+        "totalLessonCost": 0.11928000,
+        "model": "openai/gpt-4-turbo",
+        "tokens": 4414,
+        "promptTokens": 0,
+        "completionTokens": 0,
+        "cost": 0.11928000,
+        "costFormatted": "$0.1193",
+        "duration": "00:01:17.1729681"
+      },
+      {
+        "moduleTitle": "Advanced Hooks",
+        "moduleNumber": 3,
+        "lessons": [
+          {
+            "lessonTitle": "useContext Hook",
+            "lessonNumber": 1,
+            "model": "openai/gpt-4-turbo",
+            "tokens": 1195,
+            "promptTokens": 163,
+            "completionTokens": 1032,
+            "cost": 0.03259000,
+            "costFormatted": "$0.0326",
+            "duration": "00:00:21.7737742"
+          },
+          {
+            "lessonTitle": "useReducer Hook",
+            "lessonNumber": 2,
+            "model": "openai/gpt-4-turbo",
+            "tokens": 1150,
+            "promptTokens": 164,
+            "completionTokens": 986,
+            "cost": 0.03122000,
+            "costFormatted": "$0.0312",
+            "duration": "00:00:21.6942956"
+          },
+          {
+            "lessonTitle": "Custom Hooks",
+            "lessonNumber": 3,
+            "model": "openai/gpt-4-turbo",
+            "tokens": 1169,
+            "promptTokens": 160,
+            "completionTokens": 1009,
+            "cost": 0.03187000,
+            "costFormatted": "$0.0319",
+            "duration": "00:00:21.7231595"
+          },
+          {
+            "lessonTitle": "Performance Optimization with Hooks",
+            "lessonNumber": 4,
+            "model": "openai/gpt-4-turbo",
+            "tokens": 1100,
+            "promptTokens": 159,
+            "completionTokens": 941,
+            "cost": 0.02982000,
+            "costFormatted": "$0.0298",
+            "duration": "00:00:23.2938034"
+          }
+        ],
+        "totalLessonTokens": 4614,
+        "totalLessonCost": 0.12550000,
+        "model": "openai/gpt-4-turbo",
+        "tokens": 4614,
+        "promptTokens": 0,
+        "completionTokens": 0,
+        "cost": 0.12550000,
+        "costFormatted": "$0.1255",
+        "duration": "00:01:32.4860717"
+      },
+      {
+        "moduleTitle": "Building a Project with Hooks",
+        "moduleNumber": 4,
+        "lessons": [
+          {
+            "lessonTitle": "Planning Your Project",
+            "lessonNumber": 1,
+            "model": "openai/gpt-4-turbo",
+            "tokens": 1124,
+            "promptTokens": 169,
+            "completionTokens": 955,
+            "cost": 0.03034000,
+            "costFormatted": "$0.0303",
+            "duration": "00:00:19.5562707"
+          },
+          {
+            "lessonTitle": "Implementing Features Using Hooks",
+            "lessonNumber": 2,
+            "model": "openai/gpt-4-turbo",
+            "tokens": 1189,
+            "promptTokens": 170,
+            "completionTokens": 1019,
+            "cost": 0.03227000,
+            "costFormatted": "$0.0323",
+            "duration": "00:00:24.5592851"
+          },
+          {
+            "lessonTitle": "Adding Navigation and Routing",
+            "lessonNumber": 3,
+            "model": "openai/gpt-4-turbo",
+            "tokens": 1045,
+            "promptTokens": 166,
+            "completionTokens": 879,
+            "cost": 0.02803000,
+            "costFormatted": "$0.0280",
+            "duration": "00:00:20.5400501"
+          },
+          {
+            "lessonTitle": "Finalizing and Testing the Project",
+            "lessonNumber": 4,
+            "model": "openai/gpt-4-turbo",
+            "tokens": 1103,
+            "promptTokens": 164,
+            "completionTokens": 939,
+            "cost": 0.02981000,
+            "costFormatted": "$0.0298",
+            "duration": "00:00:18.3923868"
+          }
+        ],
+        "totalLessonTokens": 4461,
+        "totalLessonCost": 0.12045000,
+        "model": "openai/gpt-4-turbo",
+        "tokens": 4461,
+        "promptTokens": 0,
+        "completionTokens": 0,
+        "cost": 0.12045000,
+        "costFormatted": "$0.1205",
+        "duration": "00:01:27.0482289"
+      }
+    ]
+  }
+}
